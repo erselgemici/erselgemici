@@ -18,6 +18,7 @@ Matematik okudum; Clean Architecture, CQRS ve okunur kod en çok ilgimi çeken k
 |---|---|
 | [DevLog](https://github.com/erselgemici/DevLog) | .NET 9 Minimal API + Angular 20, Onion Architecture, CQRS |
 | [CarBook](https://github.com/erselgemici/CarBook) | ASP.NET Core 8 Web API, Onion Architecture, CQRS + MediatR, JWT |
+| [SignalRestaurant](https://github.com/erselgemici/SignalRestaurant) | ASP.NET Core 8 Web API, SignalR, N katmanlı mimari, QR kodla sipariş |
 | [Bagery](https://github.com/erselgemici/Bagery) | Clean Architecture, saf CQRS, Chain of Responsibility |
 | [Bepop](https://github.com/erselgemici/Bepop) | JWT ile ayrık mimari, ML.NET öneri motoru |
 | [LifeSure](https://github.com/erselgemici/LifeSure) | ChatGPT, ML.NET, Elasticsearch + Kibana |
